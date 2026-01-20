@@ -1,0 +1,14 @@
+/home/ailton/Área de trabalho/PROJETOS/poo_c_sharp/like_slay/bin/Debug/net8.0/like_slay
+/home/ailton/Área de trabalho/PROJETOS/poo_c_sharp/like_slay/bin/Debug/net8.0/like_slay.deps.json
+/home/ailton/Área de trabalho/PROJETOS/poo_c_sharp/like_slay/bin/Debug/net8.0/like_slay.runtimeconfig.json
+/home/ailton/Área de trabalho/PROJETOS/poo_c_sharp/like_slay/bin/Debug/net8.0/like_slay.dll
+/home/ailton/Área de trabalho/PROJETOS/poo_c_sharp/like_slay/bin/Debug/net8.0/like_slay.pdb
+/home/ailton/Área de trabalho/PROJETOS/poo_c_sharp/like_slay/obj/Debug/net8.0/like_slay.GeneratedMSBuildEditorConfig.editorconfig
+/home/ailton/Área de trabalho/PROJETOS/poo_c_sharp/like_slay/obj/Debug/net8.0/like_slay.AssemblyInfoInputs.cache
+/home/ailton/Área de trabalho/PROJETOS/poo_c_sharp/like_slay/obj/Debug/net8.0/like_slay.AssemblyInfo.cs
+/home/ailton/Área de trabalho/PROJETOS/poo_c_sharp/like_slay/obj/Debug/net8.0/like_slay.csproj.CoreCompileInputs.cache
+/home/ailton/Área de trabalho/PROJETOS/poo_c_sharp/like_slay/obj/Debug/net8.0/like_slay.dll
+/home/ailton/Área de trabalho/PROJETOS/poo_c_sharp/like_slay/obj/Debug/net8.0/refint/like_slay.dll
+/home/ailton/Área de trabalho/PROJETOS/poo_c_sharp/like_slay/obj/Debug/net8.0/like_slay.pdb
+/home/ailton/Área de trabalho/PROJETOS/poo_c_sharp/like_slay/obj/Debug/net8.0/like_slay.genruntimeconfig.cache
+/home/ailton/Área de trabalho/PROJETOS/poo_c_sharp/like_slay/obj/Debug/net8.0/ref/like_slay.dll
